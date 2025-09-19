@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - F&J Company</title>
+    <meta name="description" content="Página de contacto de F&J Company. Envíanos tu consulta sobre productos tecnológicos y te ayudaremos.">
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>
+        .skip-link {
+            position: absolute;
+            top: -40px;
+            left: 6px;
+            background: #000;
+            color: #fff;
+            padding: 8px;
+            text-decoration: none;
+            z-index: 1000;
+        }
+        .skip-link:focus {
+            top: 6px;
+        }
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+        .error-message {
+            color: #d32f2f;
+            font-size: 0.875rem;
+            margin-top: 4px;
+        }
+        .fieldset {
+            border: none;
+            padding: 0;
+            margin: 0;
+        }
+    </style>
+</head>
+
+<body class="w3-light-grey">
+    <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+    
+    <header class="w3-bar brand-gradient w3-padding-16" role="banner">
+        <nav class="w3-bar brand-gradient w3-padding-16" role="navigation" aria-label="Navegación principal">
+            <div class="w3-content">
+                <a class="w3-bar-item w3-button" role="link" aria-label="Ir a la página principal de F&J Company" href="index.html">F&J Company</a>
+                <a href="index.html" class="w3-bar-item w3-button w3-right w3-white w3-round" role="link" aria-label="Ir a la página de inicio">Inicio</a>
+                <a href="#productos" class="w3-bar-item w3-button w3-right w3-white w3-round" role="link" aria-label="Ver productos disponibles">Productos</a>
+                <a href="#categorias" class="w3-bar-item w3-button w3-right w3-white w3-round" role="link" aria-label="Explorar categorías de productos">Categorias</a>
+                <a href="#destacados" class="w3-bar-item w3-button w3-right w3-white w3-round" role="link" aria-label="Ver productos destacados">Destacados</a>
+                <a href="#ofertas" class="w3-bar-item w3-button w3-right w3-white w3-round" role="link" aria-label="Ver ofertas especiales">Ofertas</a>
+                <a href="#login" class="w3-bar-item w3-button w3-right w3-white w3-round" role="link" aria-label="Iniciar sesión en la cuenta">Iniciar sesion</a>
+                <a href="index.html" class="w3-bar-item w3-button w3-right w3-white w3-round" role="link" aria-label="Volver a la página principal">Volver al inicio</a>
+            </div>
+        </nav>
+    </header>
+    <main id="main-content" role="main">
+        <section class="w3-container w3-center w3-padding-64" aria-labelledby="contact-title">
+            <h1 id="contact-title" class="w3-xxxlarge text-gradient" style="margin:0">Contacto</h1>
+            <p class="w3-text-grey w3-large">¿Necesitas ayuda con productos tecnológicos? Escríbenos y te apoyamos.</p>
+        </section>
+
+        <section class="w3-content w3-margin-bottom" style="max-width:1200px" aria-labelledby="contact-forms">
+            <h2 id="contact-forms" class="sr-only">Formularios de contacto</h2>
+            <div class="w3-row-padding">
+
+                <div class="w3-half w3-margin-bottom">
+                    <article class="w3-white w3-card w3-round-large">
+                        <header class="w3-container w3-padding-24 w3-border-bottom">
+                            <h2 class="w3-margin-0">Envíanos un mensaje</h2>
+                        </header>
+                        <div class="w3-container w3-padding-24">
+                            <form action="#" method="POST" class="w3-container w3-padding-0" role="form" aria-label="Formulario de contacto" novalidate>
+                                <fieldset class="fieldset">
+                                    <legend class="sr-only">Información de contacto</legend>
+                                    
+                                    <div class="w3-margin-bottom">
+                                        <label for="nombre" class="w3-margin-top">Nombre completo <span class="w3-text-red" aria-label="requerido">*</span></label>
+                                        <input class="w3-input w3-round" type="text" name="nombre" id="nombre" required 
+                                               aria-label="Campo para ingresar nombre completo" 
+                                               aria-required="true"
+                                               aria-describedby="nombre-error"
+                                               autocomplete="name">
+                                        <div id="nombre-error" class="error-message" role="alert" aria-live="polite"></div>
+                                    </div>
+
+                                    <div class="w3-margin-bottom">
+                                        <label for="email">Email <span class="w3-text-red" aria-label="requerido">*</span></label>
+                                        <input class="w3-input w3-round" type="email" name="email" id="email" required 
+                                               aria-label="Campo para ingresar dirección de correo electrónico" 
+                                               aria-required="true"
+                                               aria-describedby="email-error"
+                                               autocomplete="email">
+                                        <div id="email-error" class="error-message" role="alert" aria-live="polite"></div>
+                                    </div>
+
+                                    <div class="w3-margin-bottom">
+                                        <label for="telefono">Teléfono</label>
+                                        <input class="w3-input w3-round" type="tel" name="telefono" id="telefono" 
+                                               aria-label="Campo para ingresar número de teléfono"
+                                               aria-describedby="telefono-error"
+                                               autocomplete="tel">
+                                        <div id="telefono-error" class="error-message" role="alert" aria-live="polite"></div>
+                                    </div>
+
+                                    <div class="w3-margin-bottom">
+                                        <label for="asunto">Asunto <span class="w3-text-red" aria-label="requerido">*</span></label>
+                                        <select class="w3-select w3-round" name="asunto" id="asunto" required 
+                                                aria-label="Seleccionar el asunto de la consulta" 
+                                                aria-required="true"
+                                                aria-describedby="asunto-error">
+                                            <option value="" disabled selected>Selecciona un asunto</option>
+                                            <option value="consulta">Consulta de producto</option>
+                                            <option value="soporte">Soporte técnico</option>
+                                            <option value="garantia">Garantía</option>
+                                            <option value="devolucion">Devolución</option>
+                                            <option value="mayoreo">Venta mayorista</option>
+                                            <option value="otro">Otro</option>
+                                        </select>
+                                        <div id="asunto-error" class="error-message" role="alert" aria-live="polite"></div>
+                                    </div>
+
+                                    <div class="w3-margin-bottom">
+                                        <label for="mensaje">Mensaje <span class="w3-text-red" aria-label="requerido">*</span></label>
+                                        <textarea class="w3-input w3-round" name="mensaje" id="mensaje" rows="6"
+                                                  placeholder="Describe tu consulta..." required 
+                                                  aria-label="Campo para escribir el mensaje de consulta" 
+                                                  aria-required="true"
+                                                  aria-describedby="mensaje-error"></textarea>
+                                        <div id="mensaje-error" class="error-message" role="alert" aria-live="polite"></div>
+                                    </div>
+
+                                    <button class="w3-button w3-block w3-round-large tech w3-padding-16" type="submit" 
+                                            role="button" 
+                                            aria-label="Enviar formulario de contacto">
+                                        Enviar mensaje
+                                    </button>
+                                </fieldset>
+                            </form>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="w3-half">
+                    <article class="w3-white w3-card w3-round-large">
+                        <header class="w3-container w3-padding-24 w3-border-bottom">
+                            <h2 class="w3-margin-0">Información de contacto</h2>
+                        </header>
+                        <div class="w3-container w3-padding-24">
+                            <address>
+                                <p class="w3-large"><strong>Dirección</strong></p>
+                                <p>Av. Tecnología 1234, Zona Tech, Ciudad de México, CP 01234</p>
+
+                                <p class="w3-large w3-margin-top"><strong>Teléfono</strong></p>
+                                <p><a href="tel:+51928748075" aria-label="Llamar al teléfono +51 928 748 075">+51 928 748 075</a></p>
+
+                                <p class="w3-large w3-margin-top"><strong>Email</strong></p>
+                                <p><a href="mailto:sandersongaming18@gmail.com" aria-label="Enviar correo electrónico a sandersongaming18@gmail.com">sandersongaming18@gmail.com</a></p>
+
+                                <p class="w3-large w3-margin-top"><strong>Horarios</strong></p>
+                                <p>Lun-Vie: 9:00–19:00 · Sáb: 10:00–17:00 · Dom: Cerrado</p>
+                            </address>
+
+                            <div class="w3-margin-top w3-round-large w3-hide-small" style="overflow:hidden">
+                                <iframe
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3949.9432261617817!2d-79.0239450240789!3d-8.107263681109828!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91ad3d87a50f62b9%3A0xe9c7097097b45f8c!2sInstituto%20Superior%20Tecnol%C3%B3gico%20P%C3%BAblico%20Trujillo!5e0!3m2!1ses!2spe!4v1758286564250!5m2!1ses!2spe"
+                                    width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                                    referrerpolicy="no-referrer-when-downgrade" 
+                                    role="img" 
+                                    aria-label="Mapa interactivo mostrando la ubicación de la empresa en Instituto Superior Tecnológico Público Trujillo"
+                                    title="Ubicación de F&J Company en el mapa"></iframe>
+                            </div>
+
+                            <nav class="w3-center w3-margin-top" aria-label="Enlaces a redes sociales">
+                                <a class="w3-button w3-round w3-margin-small w3-blue" href="#" role="link" aria-label="Síguenos en Facebook"><i
+                                        class="w3-xlarge w3-margin-right w3-left w3-padding-small fa fa-facebook" aria-hidden="true"></i>Facebook</a>
+                                <a class="w3-button w3-round w3-margin-small w3-light-blue" href="#" role="link" aria-label="Síguenos en Twitter"><i
+                                        class="w3-xlarge w3-margin-right w3-left w3-padding-small fa fa-twitter" aria-hidden="true"></i>Twitter</a>
+                                <a class="w3-button w3-round w3-margin-small w3-pink" href="#" role="link" aria-label="Síguenos en Instagram"><i
+                                        class="w3-xlarge w3-margin-right w3-left w3-padding-small fa fa-instagram" aria-hidden="true"></i>Instagram</a>
+                            </nav>
+                        </div>
+                    </article>
+                </div>
+
+            </div>
+        </section>
+    </main>
+    
+    <footer class="w3-container brand-gradient w3-padding-24 w3-center w3-text-white" role="contentinfo">
+        <p class="w3-small">&copy; F&j Company. Todos los derechos reservados.</p>
+        <a href="index.html" class="w3-button w3-white w3-round w3-small" role="link" aria-label="Volver a la página principal">Volver al inicio</a>
+    </footer>
+</body>
+</html>
